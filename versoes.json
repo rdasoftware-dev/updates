@@ -33,10 +33,48 @@
         "tamanho": 49543627,
         "nome": "AguiarConvite-Instalador-2.1.2.exe"
       }
+    },
+    "rda-controle": {
+      "nome": "RDA Controle",
+      "versao": "2.1.2",
+      "data": "2026-12-17",
+      "novidades": [
+        "\"RDA Central\" agora se chama \"RDA Controle\".",
+        "Novo Agente de ajuda, o Nino, no topo da tela Mensagens, com boneco que fala letra por letra.",
+        "Nova tela Treinamento do Agente: aprovar, corrigir ou descartar respostas e editar as respostas oficiais.",
+        "Nova tela Resumo e erros: envios por dia, situação do envio e do Agente, versão e erros de cada escritório.",
+        "Aparelhos mostra a versão do programa e o sistema de cada computador (versão antiga em laranja).",
+        "Mensagens: Online ou Visto por último do Mestre, imagens na largura da conversa e excluir para todos ou só para você.",
+        "Novo menu ☰ com Configurações, Versões e Procurar atualização; atualização automática conferida pela assinatura.",
+        "As janelas lembram o tamanho e a posição; a pergunta \"Tem certeza?\" do Sair sempre aparece na frente.",
+        "Ajuda (F1) e manual em PDF atualizados."
+      ],
+      "linux_deb": {
+        "url": "https://github.com/rdasoftware-dev/updates/releases/download/rda-controle-v2.1.2/RDA-Controle-2.1.2-Instalador.deb",
+        "sha256": "921fcd06f5f30220f540ae97c801b4c97eb3e24ee6c7bdfdb0f3a0f84f85c7c1",
+        "tamanho": 1459148,
+        "nome": "RDA Controle 2.1.2 - Instalador.deb"
+      }
     }
   },
-  "gerado_em": "2026-12-17T19:08:37Z",
+  "gerado_em": "2026-12-17T19:08:50Z",
   "historico": [
+    {
+      "app": "rda-controle",
+      "versao": "2.1.2",
+      "data": "2026-12-17",
+      "novidades": [
+        "\"RDA Central\" agora se chama \"RDA Controle\".",
+        "Novo Agente de ajuda, o Nino, no topo da tela Mensagens, com boneco que fala letra por letra.",
+        "Nova tela Treinamento do Agente: aprovar, corrigir ou descartar respostas e editar as respostas oficiais.",
+        "Nova tela Resumo e erros: envios por dia, situação do envio e do Agente, versão e erros de cada escritório.",
+        "Aparelhos mostra a versão do programa e o sistema de cada computador (versão antiga em laranja).",
+        "Mensagens: Online ou Visto por último do Mestre, imagens na largura da conversa e excluir para todos ou só para você.",
+        "Novo menu ☰ com Configurações, Versões e Procurar atualização; atualização automática conferida pela assinatura.",
+        "As janelas lembram o tamanho e a posição; a pergunta \"Tem certeza?\" do Sair sempre aparece na frente.",
+        "Ajuda (F1) e manual em PDF atualizados."
+      ]
+    },
     {
       "app": "aguiarconvite",
       "versao": "2.1.2",
