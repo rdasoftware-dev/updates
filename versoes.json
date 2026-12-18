@@ -18,29 +18,31 @@
     },
     "rda-controle": {
       "nome": "RDA Controle",
-      "versao": "2.1.2",
-      "data": "2026-12-17",
+      "versao": "2.1.3",
+      "data": "2026-12-18",
       "novidades": [
-        "\"RDA Central\" agora se chama \"RDA Controle\".",
-        "Novo Agente de ajuda, o Nino, no topo da tela Mensagens, com boneco que fala letra por letra.",
-        "Nova tela Treinamento do Agente: aprovar, corrigir ou descartar respostas e editar as respostas oficiais.",
-        "Nova tela Resumo e erros: envios por dia, situação do envio e do Agente, versão e erros de cada escritório.",
-        "Aparelhos mostra a versão do programa e o sistema de cada computador (versão antiga em laranja).",
-        "Mensagens: Online ou Visto por último do Mestre, imagens na largura da conversa e excluir para todos ou só para você.",
-        "Novo menu ☰ com Configurações, Versões e Procurar atualização; atualização automática conferida pela assinatura.",
-        "As janelas lembram o tamanho e a posição; a pergunta \"Tem certeza?\" do Sair sempre aparece na frente.",
-        "Ajuda (F1) e manual em PDF atualizados."
+        "Versão de teste da atualização automática: o Agente avisa em Mensagens e instala com um clique (pede só a senha do computador).",
+        "Nenhuma outra mudança em relação à 2.1.2."
       ],
       "linux_deb": {
-        "url": "https://github.com/rdasoftware-dev/updates/releases/download/rda-controle-v2.1.2/RDA-Controle-2.1.2-Instalador.deb",
-        "sha256": "921fcd06f5f30220f540ae97c801b4c97eb3e24ee6c7bdfdb0f3a0f84f85c7c1",
-        "tamanho": 1459148,
-        "nome": "RDA Controle 2.1.2 - Instalador.deb"
+        "url": "https://github.com/rdasoftware-dev/updates/releases/download/rda-controle-v2.1.3/RDA-Controle-2.1.3-Instalador.deb",
+        "sha256": "1880ec3bd30309759cd589babef0a4c639711c0b875da0b50d8df68d3d2b9423",
+        "tamanho": 1473912,
+        "nome": "RDA Controle 2.1.3 - Instalador.deb"
       }
     }
   },
-  "gerado_em": "2026-12-18T20:35:18Z",
+  "gerado_em": "2026-12-18T20:40:50Z",
   "historico": [
+    {
+      "app": "rda-controle",
+      "versao": "2.1.3",
+      "data": "2026-12-18",
+      "novidades": [
+        "Versão de teste da atualização automática: o Agente avisa em Mensagens e instala com um clique (pede só a senha do computador).",
+        "Nenhuma outra mudança em relação à 2.1.2."
+      ]
+    },
     {
       "app": "aguiarconvite",
       "versao": "2.1.3",
