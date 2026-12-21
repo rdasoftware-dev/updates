@@ -3,17 +3,27 @@
   "apps": {
     "aguiarconvite": {
       "nome": "AguiarConvite",
-      "versao": "2.1.3",
-      "data": "2026-12-18",
+      "versao": "2.1.6",
+      "data": "2026-12-21",
       "novidades": [
-        "Versão de teste da atualização automática no Linux: o Agente avisa no chat e instala com um clique (pede só a senha do computador).",
-        "Nenhuma outra mudança em relação à 2.1.2."
+        "O Nino fica dentro da janela: um clique mostra o balão \"Oi, estou aqui\"; dois cliques perguntam se ele procura versão nova.",
+        "\"Procurar atualização\" saiu do Menu: dê dois cliques no Nino (o programa também confere sozinho todo dia).",
+        "A conversa só fecha pelo botão Fechar: clicar fora não fecha mais.",
+        "Dá para editar a sua mensagem por até 2 minutos depois de enviar; quem recebeu vê \"(editada)\".",
+        "O cartão da empresa que respondeu mostra o começo da resposta (com o script do Google versão 4).",
+        "O Administrador passa a ver o Relatório do seu escritório (empresa e e-mail mascarado); o texto das respostas não sai do computador."
       ],
       "linux_deb": {
-        "url": "https://github.com/rdasoftware-dev/updates/releases/download/aguiarconvite-v2.1.3/AguiarConvite-2.1.3-Instalador.deb",
-        "sha256": "8484ac92c6a4306377d3e47e2969802508633f0afd078dab6feb942af908a344",
-        "tamanho": 3090432,
-        "nome": "AguiarConvite 2.1.3 - Instalador.deb"
+        "url": "https://github.com/rdasoftware-dev/updates/releases/download/aguiarconvite-v2.1.6/AguiarConvite-2.1.6-Instalador.deb",
+        "sha256": "ee893f51bba6cf5e455e8e7e9208c8227e224f204db2d148721ba5b7e6f37e2b",
+        "tamanho": 3716480,
+        "nome": "AguiarConvite 2.1.6 - Instalador.deb"
+      },
+      "windows": {
+        "url": "https://github.com/rdasoftware-dev/updates/releases/download/aguiarconvite-v2.1.6/AguiarConvite-2.1.6-Instalador.exe",
+        "sha256": "390a9bd62c4ba233df5af66393180b81ecc412854f28af92d5c0fdd9a202c9df",
+        "tamanho": 50144506,
+        "nome": "AguiarConvite-Instalador-2.1.6.exe"
       }
     },
     "rda-controle": {
@@ -32,8 +42,21 @@
       }
     }
   },
-  "gerado_em": "2026-12-18T20:40:50Z",
+  "gerado_em": "2026-12-21T10:38:02Z",
   "historico": [
+    {
+      "app": "aguiarconvite",
+      "versao": "2.1.6",
+      "data": "2026-12-21",
+      "novidades": [
+        "O Nino fica dentro da janela: um clique mostra o balão \"Oi, estou aqui\"; dois cliques perguntam se ele procura versão nova.",
+        "\"Procurar atualização\" saiu do Menu: dê dois cliques no Nino (o programa também confere sozinho todo dia).",
+        "A conversa só fecha pelo botão Fechar: clicar fora não fecha mais.",
+        "Dá para editar a sua mensagem por até 2 minutos depois de enviar; quem recebeu vê \"(editada)\".",
+        "O cartão da empresa que respondeu mostra o começo da resposta (com o script do Google versão 4).",
+        "O Administrador passa a ver o Relatório do seu escritório (empresa e e-mail mascarado); o texto das respostas não sai do computador."
+      ]
+    },
     {
       "app": "rda-controle",
       "versao": "2.1.3",
