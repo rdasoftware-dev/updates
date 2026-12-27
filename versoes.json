@@ -33,25 +33,39 @@
     },
     "rda-controle": {
       "nome": "RDA Controle",
-      "versao": "2.1.6",
-      "data": "2026-12-21",
+      "versao": "2.1.7",
+      "data": "2026-12-27",
       "novidades": [
-        "O Nino fica dentro da janela: um clique mostra o balão; dois cliques perguntam se ele procura versão nova.",
-        "A janela não tem mais botão Sair: use o ícone ao lado do relógio → Sair → Tenho (a pergunta some antes de fechar).",
-        "A tela de entrar já vem com o seu e-mail; é só digitar a senha.",
-        "Mensagens: botão Fechar, e clicar fora não sai do chat; editar a sua mensagem por até 2 minutos.",
-        "Resumo e erros: nova aba Relatório de cada escritório (empresa e e-mail mascarado), com busca."
+        "Mensagens: o menu da esquerda funciona sempre; o botão Fechar saiu.",
+        "A rodinha do mouse rola a conversa e a lista em qualquer ponto, também com a conversa no fim, com o Nino escrevendo ou com o mouse em cima dele.",
+        "Ajuda (F1) e Novo escritório com fundo claro.",
+        "Versões (o que mudou): página própria do RDA Controle.",
+        "☰ Menu mais curto: Configurações, Versões e Sobre. A Ajuda abre com F1; o Agente fica em Mensagens; o Treinamento, no menu da esquerda.",
+        "Dois cliques no Nino já procuram versão nova e mostram o resultado na conversa."
       ],
       "linux_deb": {
-        "url": "https://github.com/rdasoftware-dev/updates/releases/download/rda-controle-v2.1.6/RDA-Controle-2.1.6-Instalador.deb",
-        "sha256": "a25ee0a33935f7948e828941b17828931a4dbca05d4f3be1b10ecfdb2aaa3a17",
-        "tamanho": 1946490,
-        "nome": "RDA Controle 2.1.6 - Instalador.deb"
+        "url": "https://github.com/rdasoftware-dev/updates/releases/download/rda-controle-v2.1.7/RDA-Controle-2.1.7-Instalador.deb",
+        "sha256": "c366a32c1480561aaa09229e51de0cb537e731e5a39fd31bc8c7ce50acd91e24",
+        "tamanho": 1994450,
+        "nome": "RDA Controle 2.1.7 - Instalador.deb"
       }
     }
   },
-  "gerado_em": "2026-12-27T19:07:30Z",
+  "gerado_em": "2026-12-27T20:09:56Z",
   "historico": [
+    {
+      "app": "rda-controle",
+      "versao": "2.1.7",
+      "data": "2026-12-27",
+      "novidades": [
+        "Mensagens: o menu da esquerda funciona sempre; o botão Fechar saiu.",
+        "A rodinha do mouse rola a conversa e a lista em qualquer ponto, também com a conversa no fim, com o Nino escrevendo ou com o mouse em cima dele.",
+        "Ajuda (F1) e Novo escritório com fundo claro.",
+        "Versões (o que mudou): página própria do RDA Controle.",
+        "☰ Menu mais curto: Configurações, Versões e Sobre. A Ajuda abre com F1; o Agente fica em Mensagens; o Treinamento, no menu da esquerda.",
+        "Dois cliques no Nino já procuram versão nova e mostram o resultado na conversa."
+      ]
+    },
     {
       "app": "aguiarconvite",
       "versao": "2.1.7",
