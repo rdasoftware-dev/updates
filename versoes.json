@@ -3,27 +3,32 @@
   "apps": {
     "aguiarconvite": {
       "nome": "AguiarConvite",
-      "versao": "2.1.6",
-      "data": "2026-12-21",
+      "versao": "2.1.7",
+      "data": "2026-12-27",
       "novidades": [
-        "O Nino fica dentro da janela: um clique mostra o balão \"Oi, estou aqui\"; dois cliques perguntam se ele procura versão nova.",
-        "\"Procurar atualização\" saiu do Menu: dê dois cliques no Nino (o programa também confere sozinho todo dia).",
-        "A conversa só fecha pelo botão Fechar: clicar fora não fecha mais.",
-        "Dá para editar a sua mensagem por até 2 minutos depois de enviar; quem recebeu vê \"(editada)\".",
-        "O cartão da empresa que respondeu mostra o começo da resposta (com o script do Google versão 4).",
-        "O Administrador passa a ver o Relatório do seu escritório (empresa e e-mail mascarado); o texto das respostas não sai do computador."
+        "Aparência: tema escuro, letra maior ou menor (Ctrl + e Ctrl −) e botão para voltar as janelas ao tamanho padrão.",
+        "Segundo e-mail: se o e-mail da empresa não existe e ela tem outro, a carta sai sozinha para o outro, dentro do limite do dia.",
+        "WhatsApp: quando a empresa tem mais de um telefone, você escolhe para qual abrir.",
+        "Relatório: botão para exportar tudo para o Excel.",
+        "Um balão perto do relógio avisa quando o envio do dia termina ou para.",
+        "Mensagens: na lista \"Enviar para\", o nome sob o mouse não some mais; a conversa fecha pelo X.",
+        "Nino: dois cliques nele já procuram versão nova, sem precisar repetir.",
+        "Ajuda: a lista de assuntos rola com a roda do mouse. As novidades abrem dentro do programa, no menu ☰.",
+        "Os botões que dependem da planilha só ficam habilitados depois que ela é aberta, e mostram uma dica ao parar o mouse.",
+        "Com o programa aberto, ele pergunta antes de desligar o computador.",
+        "O ícone ao lado do relógio não soma mais as mensagens de outros escritórios."
       ],
       "linux_deb": {
-        "url": "https://github.com/rdasoftware-dev/updates/releases/download/aguiarconvite-v2.1.6/AguiarConvite-2.1.6-Instalador.deb",
-        "sha256": "ee893f51bba6cf5e455e8e7e9208c8227e224f204db2d148721ba5b7e6f37e2b",
-        "tamanho": 3716480,
-        "nome": "AguiarConvite 2.1.6 - Instalador.deb"
+        "url": "https://github.com/rdasoftware-dev/updates/releases/download/aguiarconvite-v2.1.7/AguiarConvite-2.1.7-Instalador.deb",
+        "sha256": "f6e133d5d71dbbff4c4a3760d16c7ccac41e638e1d686d0daacaaba9387b8931",
+        "tamanho": 3458786,
+        "nome": "AguiarConvite 2.1.7 - Instalador.deb"
       },
       "windows": {
-        "url": "https://github.com/rdasoftware-dev/updates/releases/download/aguiarconvite-v2.1.6/AguiarConvite-2.1.6-Instalador.exe",
-        "sha256": "390a9bd62c4ba233df5af66393180b81ecc412854f28af92d5c0fdd9a202c9df",
-        "tamanho": 50144506,
-        "nome": "AguiarConvite-Instalador-2.1.6.exe"
+        "url": "https://github.com/rdasoftware-dev/updates/releases/download/aguiarconvite-v2.1.7/AguiarConvite-2.1.7-Instalador.exe",
+        "sha256": "ec16cdd6fd8829ce89cd2f1117466802a99e409054b93a418bba807747985c22",
+        "tamanho": 50021069,
+        "nome": "AguiarConvite-Instalador-2.1.7.exe"
       }
     },
     "rda-controle": {
@@ -45,8 +50,26 @@
       }
     }
   },
-  "gerado_em": "2026-12-21T10:38:56Z",
+  "gerado_em": "2026-12-27T19:07:30Z",
   "historico": [
+    {
+      "app": "aguiarconvite",
+      "versao": "2.1.7",
+      "data": "2026-12-27",
+      "novidades": [
+        "Aparência: tema escuro, letra maior ou menor (Ctrl + e Ctrl −) e botão para voltar as janelas ao tamanho padrão.",
+        "Segundo e-mail: se o e-mail da empresa não existe e ela tem outro, a carta sai sozinha para o outro, dentro do limite do dia.",
+        "WhatsApp: quando a empresa tem mais de um telefone, você escolhe para qual abrir.",
+        "Relatório: botão para exportar tudo para o Excel.",
+        "Um balão perto do relógio avisa quando o envio do dia termina ou para.",
+        "Mensagens: na lista \"Enviar para\", o nome sob o mouse não some mais; a conversa fecha pelo X.",
+        "Nino: dois cliques nele já procuram versão nova, sem precisar repetir.",
+        "Ajuda: a lista de assuntos rola com a roda do mouse. As novidades abrem dentro do programa, no menu ☰.",
+        "Os botões que dependem da planilha só ficam habilitados depois que ela é aberta, e mostram uma dica ao parar o mouse.",
+        "Com o programa aberto, ele pergunta antes de desligar o computador.",
+        "O ícone ao lado do relógio não soma mais as mensagens de outros escritórios."
+      ]
+    },
     {
       "app": "rda-controle",
       "versao": "2.1.6",
