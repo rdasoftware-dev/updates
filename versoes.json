@@ -3,32 +3,25 @@
   "apps": {
     "aguiarconvite": {
       "nome": "AguiarConvite",
-      "versao": "2.1.7",
-      "data": "2026-12-27",
+      "versao": "2.1.9",
+      "data": "2026-12-28",
       "novidades": [
-        "Aparência: tema escuro, letra maior ou menor (Ctrl + e Ctrl −) e botão para voltar as janelas ao tamanho padrão.",
-        "Segundo e-mail: se o e-mail da empresa não existe e ela tem outro, a carta sai sozinha para o outro, dentro do limite do dia.",
-        "WhatsApp: quando a empresa tem mais de um telefone, você escolhe para qual abrir.",
-        "Relatório: botão para exportar tudo para o Excel.",
-        "Um balão perto do relógio avisa quando o envio do dia termina ou para.",
-        "Mensagens: na lista \"Enviar para\", o nome sob o mouse não some mais; a conversa fecha pelo X.",
-        "Nino: dois cliques nele já procuram versão nova, sem precisar repetir.",
-        "Ajuda: a lista de assuntos rola com a roda do mouse. As novidades abrem dentro do programa, no menu ☰.",
-        "Os botões que dependem da planilha só ficam habilitados depois que ela é aberta, e mostram uma dica ao parar o mouse.",
-        "Com o programa aberto, ele pergunta antes de desligar o computador.",
-        "O ícone ao lado do relógio não soma mais as mensagens de outros escritórios."
+        "Mascote: os desenhos deram lugar a animais de verdade, feitos com fotos, que piscam, falam e se mexem.",
+        "Mais animais: agora há também coelho, coruja, raposa e capivara. Escolha em ☰ → Configurações → Agente.",
+        "Configurações: embaixo do botão Salvar aparecem o mascote atual e o escolhido. A janela fecha pelo X.",
+        "Linux: quando o programa abre junto com o computador, o ícone ao lado do relógio sai do mesmo tamanho dos outros."
       ],
       "linux_deb": {
-        "url": "https://github.com/rdasoftware-dev/updates/releases/download/aguiarconvite-v2.1.7/AguiarConvite-2.1.7-Instalador.deb",
-        "sha256": "f6e133d5d71dbbff4c4a3760d16c7ccac41e638e1d686d0daacaaba9387b8931",
-        "tamanho": 3458786,
-        "nome": "AguiarConvite 2.1.7 - Instalador.deb"
+        "url": "https://github.com/rdasoftware-dev/updates/releases/download/aguiarconvite-v2.1.9/AguiarConvite-2.1.9-Instalador.deb",
+        "sha256": "ea10e9abd629baff15fbd7d1683896be81aa24f4209fe435d01af4d66a7b8fee",
+        "tamanho": 5094862,
+        "nome": "AguiarConvite 2.1.9 - Instalador.deb"
       },
       "windows": {
-        "url": "https://github.com/rdasoftware-dev/updates/releases/download/aguiarconvite-v2.1.7/AguiarConvite-2.1.7-Instalador.exe",
-        "sha256": "ec16cdd6fd8829ce89cd2f1117466802a99e409054b93a418bba807747985c22",
-        "tamanho": 50021069,
-        "nome": "AguiarConvite-Instalador-2.1.7.exe"
+        "url": "https://github.com/rdasoftware-dev/updates/releases/download/aguiarconvite-v2.1.9/AguiarConvite-2.1.9-Instalador.exe",
+        "sha256": "fb24c133d83ff084cd01e6b2b551104c1ada7c3494b4f9428a81aa8bce5f89d3",
+        "tamanho": 51647189,
+        "nome": "AguiarConvite-Instalador-2.1.9.exe"
       }
     },
     "rda-controle": {
@@ -51,8 +44,19 @@
       }
     }
   },
-  "gerado_em": "2026-12-27T20:09:56Z",
+  "gerado_em": "2026-12-29T01:40:33Z",
   "historico": [
+    {
+      "app": "aguiarconvite",
+      "versao": "2.1.9",
+      "data": "2026-12-28",
+      "novidades": [
+        "Mascote: os desenhos deram lugar a animais de verdade, feitos com fotos, que piscam, falam e se mexem.",
+        "Mais animais: agora há também coelho, coruja, raposa e capivara. Escolha em ☰ → Configurações → Agente.",
+        "Configurações: embaixo do botão Salvar aparecem o mascote atual e o escolhido. A janela fecha pelo X.",
+        "Linux: quando o programa abre junto com o computador, o ícone ao lado do relógio sai do mesmo tamanho dos outros."
+      ]
+    },
     {
       "app": "rda-controle",
       "versao": "2.1.7",
